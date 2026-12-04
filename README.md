@@ -1,16 +1,25 @@
-## Hi there 👋
+Ideas for what information the head might contain
 
-<!--
-**Tyrannosirus/Tyrannosirus** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+The memories of a (dead) god
+Important password
+Song
+Poetry
+Long forgotten language
+Universal translator
+Oracular abilities
+Spell
+Computational power
+If it dies, something changes hands
+Can tell if someone is lying
 
-Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+
+
+
+Will it talk?
+
+Might require something to divulge information 
+Uses some sort of fuel
+
+
